@@ -1,0 +1,18 @@
+{
+    "C_Cpp.default.cStandard": "c17",
+    "C_Cpp.default.intelliSenseMode": "${default}",
+    "files.associations": {
+        "*.h": "c"
+    },
+    "files.encoding": "utf8",
+    "files.insertFinalNewline": true,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "[makefile]": {
+        "editor.insertSpaces": false
+    },
+    "files.exclude": {
+        "bin": true,
+        "**/*.o": true
+    }
+}

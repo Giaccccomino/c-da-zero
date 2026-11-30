@@ -1,0 +1,10 @@
+bin/
+*.o
+*.d
+*.tmp
+progetto-finale/attivita
+progetto-finale/test_attivita
+progetto-finale/attivita.txt
+a.out
+build/
+.vscode/*.log
